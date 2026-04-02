@@ -36,3 +36,7 @@ The analysis includes multiple visual perspectives:
 * *Power BI Desktop:* For report building and dashboard design.
 * *DAX (Data Analysis Expressions):* For creating custom measures and KPI calculations.
 * *Excel:* Primary data source for the analysis.
+
+## 👩‍💻 Author
+Shivganga Dhame
+Aspiring Data Analyst | B.Tech Student
